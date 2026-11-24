@@ -1,92 +1,234 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: rgb(223, 223, 223);
-    color: rgb(46, 46, 46);
-    margin: 30px;
-}
-
-/* Títulos */
-h1, h2, h3 {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    text-align: center;
-}
-
-/* Texto ao lado da imagem */
-.conteudo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 35px;
-    padding: 30px;
-}
-
-/* Imagem */
-.conteudo img {
-    width: 40%;
-    border-radius: 15px;
-}
-
-/* Textos */
-.texto {
-    width: 60%;
-    font-family: 'Lato', sans-serif;
-    text-align: justify;
-}
-
-    p {
+    color: #d31c68;
+    margin: 0;
     font-family: 'Roboto', sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-    color: #333;
-
-    border: 2px solid #8B1E3F;
-    padding: 15px;
-    border-radius: 10px;
-    margin-bottom: 15px;
-    background-color: white;
 }
 
-/* Adaptação para celular */
-@media (max-width: 600px) {
-    .conteudo {
-        flex-direction: column;
-    }
-
-    .conteudo img,
-    .texto {
-        width: 100%;
-    }
-}
-.botao {
-    display: inline-block;
-    background-color: #d31c68;
-    color: #ffffff;
-    padding: 12px 26px;
-    font-family: 'DM Sans', Arial, sans-serif;
-    font-size: 15px;
-    font-weight: bold;
-    text-decoration: none;
-    border-radius: 8px;
-}
-
-.container-botao {
-    text-align: center;
-}
 .cabecalho {
-    background-color: #ffffff;
-    padding: 24px 5%;
+    background-color: white;
+    padding: 30px 5%;
     text-align: center;
-    border-bottom: 3px solid #bd74a7;
+    border-bottom: 4px solid #bd74a7;
 }
 
 .logo {
     font-family: 'Fraunces', Georgia, serif;
-    font-size: 28px;
-    font-weight: 700;
-    color: white;
+    font-size: 35px;
+    color: #d31c68;
     margin: 0;
 }
-header h1 {
-    font-weight: 700;
+
+.subtitulo {
+    color: #8B1E3F;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #d31c68;
+    text-align: center;
+    font-size: 25px;
+}
+
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 30px 0;
+}
+
+.apresentacao img {
+    width: 40%;
+    border-radius: 20px;
+}
+
+.introducao {
+    flex: 1;
+}
+
+.introducao p,
+.problema p,
+.mensagem p {
+    color: #333;
+    background: white;
+    border: 2px solid #8B1E3F;
+    border-radius: 10px;
+    padding: 18px;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+.problema {
+    margin-top: 45px;
+}
+
+
+
+
+.problema h2 {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.area-informacoes {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.objetivos,
+.fatos {
+    background: white;
+    border: 2px solid #8B1E3F;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.objetivo {
+    background: #fff0f5;
+    border-left: 5px solid #d31c68;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+}
+
+.objetivo h3 {
+    color: #8B1E3F;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+}
+
+.objetivo p {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.fatos {
+    background-color: #fff0f5;
+}
+
+.fato {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #ffffff;
+}
+
+
+
+.fato span {
+    background-color: #d31c68;
+    color: white;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+.fato p {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.mensagem {
+    margin-top: 40px;
+    background: #fff0f5;
+    border: 2px solid #d31c68;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.mensagem p {
+    border: none;
+    background: transparent;
+}
+
+
+.container-botao {
+    text-align: center;
+    margin: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #d31c68;
+    color: white;
+    padding: 13px 28px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #8B1E3F;
+}
+
+
+footer {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #bd74a7;
+    color: #8B1E3F;
+}
+
+/* Celulares */
+@media (max-width: 700px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+    }
+
+    .apresentacao img {
+        width: 100%;
+    }
+
+    .area-informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
 }
