@@ -68,7 +68,21 @@
         </p>
 
     </section>
+<section class="imagem-desigualdade">
+    <h2>Brasil: um país, duas realidades</h2>
 
+    <img src="desigualdade-social.jpg"
+         alt="Contraste entre uma comunidade pobre e uma área rica no Brasil">
+
+    <p>
+        A desigualdade social brasileira revela realidades muito
+        diferentes. Enquanto algumas pessoas possuem acesso a
+        moradias confortáveis e diversas oportunidades, outras
+        enfrentam dificuldades para conseguir condições básicas
+        de vida. Reduzir essa distância é essencial para construir
+        um Brasil mais justo e igualitário.
+    </p>
+</section>
     <section class="area-informacoes">
 
         <div class="objetivos">
@@ -140,6 +154,140 @@
         </aside>
 
     </section>
+
+<section class="contribuicao">
+    <h2>Como podemos contribuir para reduzir as desigualdades?</h2>
+
+    <p>
+        Reduzir as desigualdades não depende apenas dos governos,
+        mas também das atitudes de cada pessoa. Pequenas ações
+        realizadas no dia a dia podem ajudar a construir uma
+        sociedade mais justa, respeitosa e inclusiva.
+    </p>
+
+    <div class="acoes">
+        <div class="acao">
+            <h3> Respeitar as diferenças</h3>
+            <p>
+                Respeitar pessoas de diferentes culturas, origens,
+                condições sociais e características é essencial
+                para combater o preconceito.
+            </p>
+        </div>
+
+        <div class="acao">
+            <h3> Valorizar a educação</h3>
+            <p>
+                A educação deve ser acessível a todos, pois oferece
+                conhecimento e oportunidades para melhorar a
+                qualidade de vida.
+            </p>
+        </div>
+
+        <div class="acao">
+            <h3> Praticar a inclusão</h3>
+            <p>
+                Incluir todas as pessoas, sem discriminação,
+                ajuda a garantir que todos tenham voz e participação
+                na sociedade.
+            </p>
+        </div>
+
+        <div class="acao">
+            <h3> Defender os direitos</h3>
+            <p>
+                Apoiar a igualdade de direitos e oportunidades
+                contribui para uma sociedade onde ninguém seja
+                prejudicado por sua condição social.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="quiz">
+    <h2> Quiz: Teste seus conhecimentos sobre a ODS 10!</h2>
+
+
+    <div class="pergunta-quiz">
+        <h3>1. O que significa ODS 10?</h3>
+        <label><input type="radio" name="p1" value="a"> A) Igualdade de gênero</label>
+        <label><input type="radio" name="p1" value="b"> B) Redução das desigualdades</label>
+        <label><input type="radio" name="p1" value="c"> C) Educação de qualidade</label>
+    </div>
+
+    <div class="pergunta-quiz">
+        <h3>2. Qual organização criou os Objetivos de Desenvolvimento Sustentável?</h3>
+        <label><input type="radio" name="p2" value="a"> A) ONU</label>
+        <label><input type="radio" name="p2" value="b"> B) FIFA</label>
+        <label><input type="radio" name="p2" value="c"> C) NASA</label>
+    </div>
+
+    <div class="pergunta-quiz">
+        <h3>3. Qual atitude ajuda a reduzir as desigualdades?</h3>
+        <label><input type="radio" name="p3" value="a"> A) Discriminar as pessoas</label>
+        <label><input type="radio" name="p3" value="b"> B) Excluir quem é diferente</label>
+        <label><input type="radio" name="p3" value="c"> C) Respeitar todas as pessoas</label>
+    </div>
+
+    <div class="pergunta-quiz">
+        <h3>4. Em quais áreas a desigualdade pode aparecer?</h3>
+        <label><input type="radio" name="p4" value="a"> A) Educação, saúde e trabalho</label>
+        <label><input type="radio" name="p4" value="b"> B) Apenas no esporte</label>
+        <label><input type="radio" name="p4" value="c"> C) Apenas na tecnologia</label>
+    </div>
+
+    <div class="pergunta-quiz">
+        <h3>5. Quem deve combater as desigualdades?</h3>
+        <label><input type="radio" name="p5" value="a"> A) Somente o governo</label>
+        <label><input type="radio" name="p5" value="b"> B) Toda a sociedade</label>
+        <label><input type="radio" name="p5" value="c"> C) Somente as escolas</label>
+    </div>
+
+    <button onclick="corrigirQuiz()">Finalizar Quiz</button>
+
+    <h3 id="resultado-quiz"></h3>
+</section>
+
+<script>
+function corrigirQuiz() {
+    const respostas = {
+        p1: "b",
+        p2: "a",
+        p3: "c",
+        p4: "a",
+        p5: "b"
+    };
+
+    let pontos = 0;
+    let respondidas = 0;
+
+    for (let pergunta in respostas) {
+        const resposta = document.querySelector(
+            'input[name="' + pergunta + '"]:checked'
+        );
+
+        if (resposta) {
+            respondidas++;
+
+            if (resposta.value === respostas[pergunta]) {
+                pontos++;
+            }
+        }
+    }
+
+    if (respondidas < 5) {
+        document.getElementById("resultado-quiz").textContent =
+            "Responda todas as perguntas antes de finalizar!";
+        return;
+    }
+
+    document.getElementById("resultado-quiz").textContent =
+        "Você acertou " + pontos + " de 5 perguntas! " +
+        (pontos === 5 ? "Parabéns! Você sabe tudo sobre a ODS 10! " :
+        pontos >= 3 ? "Muito bem! Continue aprendendo! " :
+        "Continue estudando e aprendendo sobre igualdade! ");
+}
+</script>
 
     <section class="mensagem">
 
